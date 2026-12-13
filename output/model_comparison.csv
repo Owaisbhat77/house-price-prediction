@@ -1,0 +1,4 @@
+,MAE_lakh,RMSE_lakh,R2
+Ridge,7.31,9.92,0.9452
+Random Forest,4.51,5.62,0.9824
+Gradient Boosting,4.53,5.62,0.9824

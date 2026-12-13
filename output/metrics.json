@@ -1,0 +1,17 @@
+{
+  "Ridge": {
+    "MAE_lakh": 7.31,
+    "RMSE_lakh": 9.92,
+    "R2": 0.9452
+  },
+  "Random Forest": {
+    "MAE_lakh": 4.51,
+    "RMSE_lakh": 5.62,
+    "R2": 0.9824
+  },
+  "Gradient Boosting": {
+    "MAE_lakh": 4.53,
+    "RMSE_lakh": 5.62,
+    "R2": 0.9824
+  }
+}
